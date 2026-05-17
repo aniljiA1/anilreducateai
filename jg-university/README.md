@@ -44,14 +44,9 @@ npm run build && npm start
 
 ### Vercel (recommended)
 ```bash
-npx vercel
+https://anilreducateai.vercel.app/
 ```
 
-### Netlify
-```bash
-npm run build
-# Deploy the .next folder
-```
 
 ## Project Structure
 
